@@ -61,7 +61,7 @@ export default function LicensesPage() {
         <section aria-labelledby="en-demo">
           <h2 id="en-demo">3. Recorded Demo airspace</h2>
           <p>
-            Recorded Demo is a small bundled deterministic synthetic scene used for previews, AR Star Dome testing, and offline demonstrations. It is marked <strong>DEMO · RECORDED AIRSPACE · SYNTHETIC</strong>, loops within a bounded duration, and is not current live aircraft traffic.
+            Recorded Demo is a small bundled deterministic synthetic scene used for previews, AR Star Dome testing, and offline demonstrations. It is marked <strong>DEMO: RECORDED AIRSPACE / SYNTHETIC</strong>, loops within a bounded duration, and is not current live aircraft traffic.
           </p>
         </section>
         <section aria-labelledby="en-third">
@@ -106,7 +106,7 @@ export default function LicensesPage() {
         <section aria-labelledby="zh-demo">
           <h2 id="zh-demo">三、Recorded Demo 空域</h2>
           <p>
-            Recorded Demo 是内置的小型确定性合成场景，用于预览、星空天幕演示和离线体验。它会明确标记为<strong> DEMO · RECORDED AIRSPACE · SYNTHETIC</strong>，在有限时长内循环，不是当前真实航班数据。
+            Recorded Demo 是内置的小型确定性合成场景，用于预览、星空天幕演示和离线体验。它会明确标记为<strong> DEMO: RECORDED AIRSPACE / SYNTHETIC</strong>，在有限时长内循环，不是当前真实航班数据。
           </p>
         </section>
         <section aria-labelledby="zh-third">

@@ -9,7 +9,7 @@ function RadarIllustration() {
     <div className="radar-device" role="img" aria-label="AeroWisp radar illustration">
       <div className="radar-topline">
         <span>
-          <i className="live-dot" /> LIVE AIRSPACE
+          <i className="live-dot" /> Live airspace
         </span>
         <b>12.6 NM</b>
       </div>
@@ -29,13 +29,13 @@ function RadarIllustration() {
       </div>
       <div className="radar-readout">
         <span>
-          HEADING <b>000°</b>
+          Heading <b>000°</b>
         </span>
         <span>
-          TRACKS <b>07</b>
+          Tracks <b>07</b>
         </span>
         <span>
-          AGE <b>12s</b>
+          Age <b>12s</b>
         </span>
       </div>
     </div>
@@ -45,6 +45,21 @@ function RadarIllustration() {
 export default function HomeClient() {
   const [lang] = useAeroWispLang();
   const t = COPY[lang];
+  const arrowDown = (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 5v14M5 12l7 7 7-7" />
+    </svg>
+  );
+  const arrowRight = (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+  const arrowUpRight = (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 17L17 7M7 7h10v10" />
+    </svg>
+  );
 
   return (
     <>
@@ -52,7 +67,6 @@ export default function HomeClient() {
       <main id="main-content">
         <section className="hero wrap">
           <div className="hero-copy">
-            <p className="eyebrow">{t.heroEyebrow}</p>
             <h1>
               {t.heroH1a}
               <span>{t.heroH1b}</span>
@@ -60,8 +74,8 @@ export default function HomeClient() {
             <p className="lede">{t.heroLede}</p>
             <div className="hero-actions">
               <Link className="button button-primary" href="#features">
-                {t.heroCta1}
-                <span aria-hidden="true"> ↓</span>
+                <span>{t.heroCta1}</span>
+                {arrowDown}
               </Link>
               <Link className="button button-secondary" href="/privacy/">
                 {t.heroCta2}
@@ -76,7 +90,6 @@ export default function HomeClient() {
 
         <section className="statement-section">
           <div className="wrap statement-grid">
-            <p className="eyebrow">{t.stmtEyebrow}</p>
             <h2>{t.stmtH2}</h2>
             <p>{t.stmtP}</p>
           </div>
@@ -86,38 +99,35 @@ export default function HomeClient() {
           <div className="wrap">
             <div className="section-heading">
               <div>
-                <p className="eyebrow">{t.featEyebrow}</p>
                 <h2>{t.featH2}</h2>
               </div>
               <p>{t.featSub}</p>
             </div>
-            <div className="feature-grid">
+            <ol className="feature-grid">
               {t.features.map((feature) => (
-                <article key={feature.n} className="feature-card">
-                  <span className="feature-number">{feature.n}</span>
+                <li key={feature.n} className="feature-card">
                   <h3>{feature.title}</h3>
                   <p>{feature.body}</p>
-                </article>
+                </li>
               ))}
-            </div>
+            </ol>
           </div>
         </section>
 
         <section className="showcase-section wrap">
           <div className="showcase-copy">
-            <p className="eyebrow">{t.srcEyebrow}</p>
             <h2>{t.srcH2}</h2>
             <p>{t.srcP}</p>
             <Link className="inline-link" href="/licenses/">
-              {t.srcLink}
-              <span aria-hidden="true"> →</span>
+              <span>{t.srcLink}</span>
+              {arrowRight}
             </Link>
           </div>
           <div className="source-card">
             <div>
-              <span className="source-kicker">CURRENT SOURCE</span>
-              <strong>DEMO · RECORDED AIRSPACE</strong>
-              <small>SYNTHETIC · 120s LOOP</small>
+              <span className="source-kicker">Current source</span>
+              <strong>Demo: Recorded Airspace</strong>
+              <small>Synthetic scene, 120s loop</small>
             </div>
             <div className="source-bars" aria-hidden="true">
               <i />
@@ -134,14 +144,13 @@ export default function HomeClient() {
 
         <section className="trust-section wrap">
           <div>
-            <p className="eyebrow">{t.trustEyebrow}</p>
             <h2>{t.trustH2}</h2>
           </div>
           <div>
             <p>{t.trustP}</p>
             <Link className="inline-link" href="/privacy/">
-              {t.trustLink}
-              <span aria-hidden="true"> →</span>
+              <span>{t.trustLink}</span>
+              {arrowRight}
             </Link>
           </div>
         </section>
@@ -150,17 +159,17 @@ export default function HomeClient() {
           <Link href="/support/">
             <span>01</span>
             <strong>{t.card1}</strong>
-            <i aria-hidden="true">↗</i>
+            {arrowUpRight}
           </Link>
           <Link href="/privacy/">
             <span>02</span>
             <strong>{t.card2}</strong>
-            <i aria-hidden="true">↗</i>
+            {arrowUpRight}
           </Link>
           <Link href="/terms/">
             <span>03</span>
             <strong>{t.card3}</strong>
-            <i aria-hidden="true">↗</i>
+            {arrowUpRight}
           </Link>
         </section>
       </main>

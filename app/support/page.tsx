@@ -82,7 +82,6 @@ export default function SupportPage() {
           </p>
         </section>
         <section aria-labelledby="en-contact" className="contact-panel">
-          <p className="eyebrow">Contact</p>
           <h2 id="en-contact">Still need help?</h2>
           <p>
             Describe what you expected, what happened, and the shortest reproduction steps. Include your app version, device model, and iOS or iPadOS version when relevant.
@@ -140,7 +139,6 @@ export default function SupportPage() {
           </p>
         </section>
         <section aria-labelledby="zh-contact" className="contact-panel">
-          <p className="eyebrow">联系我们</p>
           <h2 id="zh-contact">仍需要帮助？</h2>
           <p>
             请说明预期结果、实际现象和最短复现步骤；如相关，请附带 App 版本、设备型号与 iOS / iPadOS 系统版本。

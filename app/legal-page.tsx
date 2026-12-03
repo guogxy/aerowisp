@@ -7,8 +7,8 @@ import { SiteFooter, SiteHeader } from "./site-chrome";
 export type TocItem = { id: string; label: string };
 
 export function InfoPage({
-  eyebrow,
-  eyebrowZh,
+  eyebrow: _eyebrow,
+  eyebrowZh: _eyebrowZh,
   title,
   titleZh,
   intro,
@@ -19,8 +19,8 @@ export function InfoPage({
   tocZh,
   children,
 }: {
-  eyebrow: string;
-  eyebrowZh: string;
+  eyebrow?: string;
+  eyebrowZh?: string;
   title: string;
   titleZh: string;
   intro: string;
@@ -31,6 +31,8 @@ export function InfoPage({
   tocZh?: TocItem[];
   children: ReactNode;
 }) {
+  void _eyebrow;
+  void _eyebrowZh;
   const [lang] = useAeroWispLang();
   const notice = COPY[lang].docNotice;
 
@@ -40,10 +42,6 @@ export function InfoPage({
       <main id="main-content">
         <section className="info-hero">
           <div className="wrap">
-            <p className="eyebrow">
-              <span data-lang="en">{eyebrow}</span>
-              <span data-lang="zh">{eyebrowZh}</span>
-            </p>
             <h1>
               <span data-lang="en">{title}</span>
               <span data-lang="zh">{titleZh}</span>

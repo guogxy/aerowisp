@@ -83,7 +83,6 @@ export default function TermsPage() {
           </p>
         </section>
         <section className="contact-panel">
-          <p className="eyebrow">Questions</p>
           <h2>Need clarification?</h2>
           <p>
             Read the <Link href="/support/">support page</Link> for practical help or contact the address listed there.
@@ -139,7 +138,6 @@ export default function TermsPage() {
           </p>
         </section>
         <section className="contact-panel">
-          <p className="eyebrow">问题</p>
           <h2>需要说明？</h2>
           <p>
             请阅读<Link href="/support/">支持页面</Link>获取实用帮助，或联系页面列出的邮箱。
